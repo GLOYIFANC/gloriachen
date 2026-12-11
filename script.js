@@ -15,7 +15,7 @@
   var path = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav__links a").forEach(function (a) {
     var href = a.getAttribute("href");
-    if (href === path || (path === "" && href === "index.html")) {
+    if (href === path || (href === "./" && path === "index.html")) {
       a.classList.add("active");
     }
   });
